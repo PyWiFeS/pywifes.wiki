@@ -1,13 +1,13 @@
 Welcome to the pipeline wiki ! This should contain all the info required to download, install, run and undertsand PyWiFeS. Hopefully these pages will get filled with useful information overtime. 
 
 
-### Downloading PyWiFeS ###
+### Downloading PyWiFeS
 
 From version 0.7.1 of PyWiFeS, we have migrated the code to a Github repository. The latest release can be found here: [https://github.com/PyWiFeS/pipeline/releases/latest][(https://github.com/PyWiFeS/pipeline/releases/latest)
 
 Note that you do NOT need to install git or create a Github account to download the code.
 
-### ​Installing PyWiFeS ###​
+### ​Installing PyWiFeS
 
 1) After downloading PyWiFeS, unzip the archive and save its content anywhere you like.
 2) Add the 'src/' subdirectory to your PYTHONPATH
