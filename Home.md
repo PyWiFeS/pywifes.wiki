@@ -14,7 +14,7 @@ Note that you do NOT need to install git or create a Github account to download 
 
 And voilà !
 
-Note to pre-v0.7.1 PyWiFeS users:
+Note to pre-v0.7.1 PyWiFeS users:  
 Prior to v0.7.1, installing PyWiFeS required the definition of the global variable "PYWIFES_DIR". This is NOT the case anymore. If you are updating to v0.7.1 or above and have previously defined "PYWFIES_DIR", you can a) update the definition of "PYWIFES_DIR" accordingly or b) remove the definition of "PYWIFES_DIR" altogether (recommended).
 
 
