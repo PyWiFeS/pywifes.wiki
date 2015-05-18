@@ -1,5 +1,6 @@
 Welcome to the pipeline wiki ! This should contain all the info required to download, install, run and undertsand PyWiFeS. Hopefully these pages will get filled with useful information overtime. 
 
+Have a look at http://pywifes.github.io/pipeline for a better looking site !
 
 ### Downloading PyWiFeS
 
